@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/karanfil-bakery/static/css/main.71b7ffcf.css",
+    "main.js": "/karanfil-bakery/static/js/main.96614557.js",
+    "static/js/204.75ccf3c2.chunk.js": "/karanfil-bakery/static/js/204.75ccf3c2.chunk.js",
+    "static/js/381.bcece336.chunk.js": "/karanfil-bakery/static/js/381.bcece336.chunk.js",
+    "static/js/714.ba5e479c.chunk.js": "/karanfil-bakery/static/js/714.ba5e479c.chunk.js",
+    "static/js/175.8ab9e6f9.chunk.js": "/karanfil-bakery/static/js/175.8ab9e6f9.chunk.js",
+    "static/js/453.e326b9bb.chunk.js": "/karanfil-bakery/static/js/453.e326b9bb.chunk.js",
+    "index.html": "/karanfil-bakery/index.html",
+    "main.71b7ffcf.css.map": "/karanfil-bakery/static/css/main.71b7ffcf.css.map",
+    "main.96614557.js.map": "/karanfil-bakery/static/js/main.96614557.js.map",
+    "204.75ccf3c2.chunk.js.map": "/karanfil-bakery/static/js/204.75ccf3c2.chunk.js.map",
+    "381.bcece336.chunk.js.map": "/karanfil-bakery/static/js/381.bcece336.chunk.js.map",
+    "714.ba5e479c.chunk.js.map": "/karanfil-bakery/static/js/714.ba5e479c.chunk.js.map",
+    "175.8ab9e6f9.chunk.js.map": "/karanfil-bakery/static/js/175.8ab9e6f9.chunk.js.map",
+    "453.e326b9bb.chunk.js.map": "/karanfil-bakery/static/js/453.e326b9bb.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.71b7ffcf.css",
+    "static/js/main.96614557.js"
+  ]
+}
